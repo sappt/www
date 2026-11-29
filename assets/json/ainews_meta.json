@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28 12:11 KST",
+ "updated": "2026-11-29 10:56 KST",
  "stats": {
-  "total": 452,
-  "visible": 180,
+  "total": 453,
+  "visible": 181,
   "hidden": 272,
   "sources": 212,
   "oldest": "2026-02-10",
@@ -57,12 +57,12 @@
  "chips": [
   {
    "word": "농약",
-   "count": 84,
+   "count": 85,
    "type": "주제"
   },
   {
    "word": "방제",
-   "count": 76,
+   "count": 77,
    "type": "주제"
   },
   {
@@ -638,11 +638,11 @@
   "주제": [
    {
     "word": "농약",
-    "count": 84
+    "count": 85
    },
    {
     "word": "방제",
-    "count": 76
+    "count": 77
    },
    {
     "word": "작물보호제",
@@ -657,12 +657,12 @@
     "count": 6
    },
    {
-    "word": "제초제",
+    "word": "약제저항성",
     "count": 5
    },
    {
-    "word": "약제저항성",
-    "count": 4
+    "word": "제초제",
+    "count": 5
    },
    {
     "word": "생물농약",
