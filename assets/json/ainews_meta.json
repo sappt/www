@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30 11:35 KST",
+ "updated": "2026-12-01 18:48 KST",
  "stats": {
-  "total": 454,
-  "visible": 182,
-  "hidden": 272,
-  "sources": 212,
+  "total": 457,
+  "visible": 183,
+  "hidden": 274,
+  "sources": 214,
   "oldest": "2026-02-10",
-  "newest": "2026-11-27"
+  "newest": "2026-12-01"
  },
  "settings": {
   "recent_days": 180,
@@ -716,7 +716,7 @@
    },
    {
     "word": "경농",
-    "count": 3
+    "count": 4
    },
    {
     "word": "식약처",
