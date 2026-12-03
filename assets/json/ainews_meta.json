@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03 01:40 KST",
+ "updated": "2026-12-04 05:56 KST",
  "stats": {
-  "total": 460,
-  "visible": 185,
-  "hidden": 275,
-  "sources": 214,
+  "total": 463,
+  "visible": 186,
+  "hidden": 277,
+  "sources": 216,
   "oldest": "2026-02-10",
-  "newest": "2026-12-01"
+  "newest": "2026-12-03"
  },
  "settings": {
   "recent_days": 180,
@@ -62,7 +62,7 @@
   },
   {
    "word": "방제",
-   "count": 77,
+   "count": 78,
    "type": "주제"
   },
   {
@@ -642,7 +642,7 @@
    },
    {
     "word": "방제",
-    "count": 77
+    "count": 78
    },
    {
     "word": "작물보호제",
