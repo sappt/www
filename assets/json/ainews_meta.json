@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04 05:56 KST",
+ "updated": "2026-12-04 19:35 KST",
  "stats": {
-  "total": 463,
-  "visible": 186,
+  "total": 464,
+  "visible": 187,
   "hidden": 277,
   "sources": 216,
   "oldest": "2026-02-10",
@@ -57,7 +57,7 @@
  "chips": [
   {
    "word": "농약",
-   "count": 85,
+   "count": 86,
    "type": "주제"
   },
   {
@@ -72,7 +72,7 @@
   },
   {
    "word": "병해충",
-   "count": 19,
+   "count": 20,
    "type": "주제"
   },
   {
@@ -638,7 +638,7 @@
   "주제": [
    {
     "word": "농약",
-    "count": 85
+    "count": 86
    },
    {
     "word": "방제",
@@ -650,7 +650,7 @@
    },
    {
     "word": "병해충",
-    "count": 19
+    "count": 20
    },
    {
     "word": "잔류농약",
