@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07 11:23 KST",
+ "updated": "2026-12-08 16:02 KST",
  "stats": {
-  "total": 469,
-  "visible": 191,
+  "total": 470,
+  "visible": 192,
   "hidden": 278,
   "sources": 217,
   "oldest": "2026-02-10",
@@ -57,7 +57,7 @@
  "chips": [
   {
    "word": "농약",
-   "count": 89,
+   "count": 90,
    "type": "주제"
   },
   {
@@ -638,7 +638,7 @@
   "주제": [
    {
     "word": "농약",
-    "count": 89
+    "count": 90
    },
    {
     "word": "방제",
