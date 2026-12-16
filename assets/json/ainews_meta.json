@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16 00:20 KST",
+ "updated": "2026-12-16 18:28 KST",
  "stats": {
-  "total": 476,
-  "visible": 194,
-  "hidden": 282,
-  "sources": 219,
+  "total": 479,
+  "visible": 196,
+  "hidden": 283,
+  "sources": 220,
   "oldest": "2026-02-10",
-  "newest": "2026-12-14"
+  "newest": "2026-12-16"
  },
  "settings": {
   "recent_days": 180,
@@ -62,7 +62,7 @@
   },
   {
    "word": "방제",
-   "count": 81,
+   "count": 83,
    "type": "주제"
   },
   {
@@ -92,7 +92,7 @@
   },
   {
    "word": "화상병",
-   "count": 9,
+   "count": 10,
    "type": "병해충"
   },
   {
@@ -131,7 +131,7 @@
    "type": "작물"
   },
   {
-   "word": "토마토",
+   "word": "양파",
    "count": 4,
    "type": "작물"
   },
@@ -161,16 +161,16 @@
     "count": 4
    },
    {
+    "word": "양파",
+    "count": 4
+   },
+   {
     "word": "토마토",
     "count": 4
    },
    {
-    "word": "양파",
-    "count": 3
-   },
-   {
     "word": "마늘",
-    "count": 2
+    "count": 3
    },
    {
     "word": "배추",
@@ -528,7 +528,7 @@
   "병해충": [
    {
     "word": "화상병",
-    "count": 9
+    "count": 10
    },
    {
     "word": "선충",
@@ -642,7 +642,7 @@
    },
    {
     "word": "방제",
-    "count": 81
+    "count": 83
    },
    {
     "word": "작물보호제",
@@ -723,15 +723,15 @@
     "count": 3
    },
    {
+    "word": "인바이오",
+    "count": 3
+   },
+   {
     "word": "팜한농",
     "count": 3
    },
    {
     "word": "농관원",
-    "count": 2
-   },
-   {
-    "word": "인바이오",
     "count": 2
    },
    {
