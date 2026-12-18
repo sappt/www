@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17 10:44 KST",
+ "updated": "2026-12-18 09:21 KST",
  "stats": {
-  "total": 480,
-  "visible": 196,
-  "hidden": 284,
-  "sources": 221,
+  "total": 482,
+  "visible": 197,
+  "hidden": 285,
+  "sources": 223,
   "oldest": "2026-02-10",
   "newest": "2026-12-17"
  },
@@ -665,16 +665,16 @@
     "count": 5
    },
    {
+    "word": "살충제",
+    "count": 3
+   },
+   {
     "word": "생물농약",
     "count": 3
    },
    {
     "word": "예찰",
     "count": 3
-   },
-   {
-    "word": "살충제",
-    "count": 2
    },
    {
     "word": "농자재",
