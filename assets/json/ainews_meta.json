@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19 09:13 KST",
+ "updated": "2026-12-20 08:48 KST",
  "stats": {
-  "total": 483,
-  "visible": 198,
-  "hidden": 285,
-  "sources": 223,
+  "total": 489,
+  "visible": 199,
+  "hidden": 290,
+  "sources": 226,
   "oldest": "2026-02-10",
-  "newest": "2026-12-17"
+  "newest": "2026-12-19"
  },
  "settings": {
   "recent_days": 180,
@@ -57,7 +57,7 @@
  "chips": [
   {
    "word": "농약",
-   "count": 91,
+   "count": 92,
    "type": "주제"
   },
   {
@@ -638,7 +638,7 @@
   "주제": [
    {
     "word": "농약",
-    "count": 91
+    "count": 92
    },
    {
     "word": "방제",
