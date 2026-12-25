@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-24",
+  "cat": "병해충 발생",
+  "title": "농진청, 농작물 병해충 이미지 데이터 10만 건 개방",
+  "source": "한국농어민신문",
+  "publisher": "https://www.agrinet.co.kr",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sUTNvY0JSRHQ2Q2t6VWJXci01aEgyZE1ZeTVsWXpRMkdBSmEwekhDaUJVekNPekwzb1RkZ01NcE4xWjdqV0dvM1hOWUllbFpuOEFTd0FPOFFsdDRSUDRVdHJOSGh2NkJGUHRVXw?oc=5",
+  "score": 3,
+  "hidden": false
+ },
+ {
   "date": "2026-12-23",
   "cat": "농약·작물보호",
   "title": "'농약 37%를 줄인 AI 무인방제' 국가연구개발 우수성과 100선 선정",
@@ -16,6 +26,16 @@
   "source": "푸드아이콘",
   "publisher": "https://www.foodicon.co.kr",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwMlNMODQ5a2laZjNBMGRyZ3BRRmxibl9NQUhJOWFmeWExVE1wSW1obnVPN3k3eTVNOG1EZ3R1T0dhSTBlY2VjWnRHUC1SN0FUMGFwQ1hnX0N4bnIyQ1hFZENQSXFMWkJQZzVKeQ?oc=5",
+  "score": 0,
+  "hidden": true
+ },
+ {
+  "date": "2026-12-21",
+  "cat": "병해충 발생",
+  "title": "농진청, 농작물 병해충 이미지 데이터 10만건 개방",
+  "source": "매일일보",
+  "publisher": "https://www.m-i.kr",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jb0lscHZ0M0lsUXRtdjhCUzdESnRzSG9XNXNlcHlkTVVYTGJlTmM1VzhLY2tBSU1RZVRDMDV5N0NJSzV5ZFI0SzlhTjRKQ1hsUWZYZ3hlbHJ5MlZTaVh6WEFmRW0?oc=5",
   "score": 0,
   "hidden": true
  },
