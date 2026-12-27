@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26 10:00 KST",
+ "updated": "2026-12-27 09:29 KST",
  "stats": {
   "total": 500,
-  "visible": 205,
-  "hidden": 295,
+  "visible": 206,
+  "hidden": 294,
   "sources": 229,
-  "oldest": "2026-02-10",
-  "newest": "2026-12-25"
+  "oldest": "2026-02-17",
+  "newest": "2026-12-26"
  },
  "settings": {
   "recent_days": 180,
@@ -62,12 +62,12 @@
   },
   {
    "word": "방제",
-   "count": 84,
+   "count": 85,
    "type": "주제"
   },
   {
    "word": "작물보호제",
-   "count": 24,
+   "count": 25,
    "type": "주제"
   },
   {
@@ -642,11 +642,11 @@
    },
    {
     "word": "방제",
-    "count": 84
+    "count": 85
    },
    {
     "word": "작물보호제",
-    "count": 24
+    "count": 25
    },
    {
     "word": "병해충",
@@ -719,15 +719,15 @@
     "count": 5
    },
    {
+    "word": "팜한농",
+    "count": 4
+   },
+   {
     "word": "식약처",
     "count": 3
    },
    {
     "word": "인바이오",
-    "count": 3
-   },
-   {
-    "word": "팜한농",
     "count": 3
    },
    {
