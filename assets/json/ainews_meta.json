@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27 09:29 KST",
+ "updated": "2026-12-28 09:50 KST",
  "stats": {
   "total": 500,
   "visible": 206,
   "hidden": 294,
-  "sources": 229,
-  "oldest": "2026-02-17",
+  "sources": 227,
+  "oldest": "2026-02-25",
   "newest": "2026-12-26"
  },
  "settings": {
@@ -57,17 +57,17 @@
  "chips": [
   {
    "word": "농약",
-   "count": 94,
+   "count": 93,
    "type": "주제"
   },
   {
    "word": "방제",
-   "count": 85,
+   "count": 84,
    "type": "주제"
   },
   {
    "word": "작물보호제",
-   "count": 25,
+   "count": 26,
    "type": "주제"
   },
   {
@@ -638,15 +638,15 @@
   "주제": [
    {
     "word": "농약",
-    "count": 94
+    "count": 93
    },
    {
     "word": "방제",
-    "count": 85
+    "count": 84
    },
    {
     "word": "작물보호제",
-    "count": 25
+    "count": 26
    },
    {
     "word": "병해충",
@@ -765,10 +765,6 @@
     "count": 1
    },
    {
-    "word": "직권등록",
-    "count": 1
-   },
-   {
     "word": "차등관리제",
     "count": 1
    },
@@ -786,6 +782,10 @@
    },
    {
     "word": "잔류허용기준",
+    "count": 0
+   },
+   {
+    "word": "직권등록",
     "count": 0
    },
    {
