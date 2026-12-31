@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30 11:24 KST",
+ "updated": "2026-12-31 10:34 KST",
  "stats": {
   "total": 500,
-  "visible": 206,
-  "hidden": 294,
+  "visible": 207,
+  "hidden": 293,
   "sources": 227,
-  "oldest": "2026-02-25",
-  "newest": "2026-12-29"
+  "oldest": "2026-03-09",
+  "newest": "2026-12-30"
  },
  "settings": {
   "recent_days": 180,
@@ -57,17 +57,17 @@
  "chips": [
   {
    "word": "농약",
-   "count": 93,
+   "count": 94,
    "type": "주제"
   },
   {
    "word": "방제",
-   "count": 83,
+   "count": 82,
    "type": "주제"
   },
   {
    "word": "작물보호제",
-   "count": 26,
+   "count": 27,
    "type": "주제"
   },
   {
@@ -87,7 +87,7 @@
   },
   {
    "word": "벼",
-   "count": 14,
+   "count": 13,
    "type": "작물"
   },
   {
@@ -116,6 +116,11 @@
    "type": "주제"
   },
   {
+   "word": "양파",
+   "count": 5,
+   "type": "작물"
+  },
+  {
    "word": "콩",
    "count": 5,
    "type": "작물"
@@ -127,11 +132,6 @@
   },
   {
    "word": "밀",
-   "count": 4,
-   "type": "작물"
-  },
-  {
-   "word": "양파",
    "count": 4,
    "type": "작물"
   },
@@ -155,7 +155,11 @@
   "작물": [
    {
     "word": "벼",
-    "count": 14
+    "count": 13
+   },
+   {
+    "word": "양파",
+    "count": 5
    },
    {
     "word": "콩",
@@ -163,10 +167,6 @@
    },
    {
     "word": "밀",
-    "count": 4
-   },
-   {
-    "word": "양파",
     "count": 4
    },
    {
@@ -560,6 +560,10 @@
     "count": 1
    },
    {
+    "word": "시들음병",
+    "count": 1
+   },
+   {
     "word": "총채벌레",
     "count": 1
    },
@@ -597,10 +601,6 @@
    },
    {
     "word": "세균병",
-    "count": 0
-   },
-   {
-    "word": "시들음병",
     "count": 0
    },
    {
@@ -643,15 +643,15 @@
   "주제": [
    {
     "word": "농약",
-    "count": 93
+    "count": 94
    },
    {
     "word": "방제",
-    "count": 83
+    "count": 82
    },
    {
     "word": "작물보호제",
-    "count": 26
+    "count": 27
    },
    {
     "word": "병해충",

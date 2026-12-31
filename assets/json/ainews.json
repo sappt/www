@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-30",
+  "cat": "농약·작물보호",
+  "title": "박영주 전국작물보호제유통협회 회장",
+  "source": "영농자재신문",
+  "publisher": "https://www.newsfm.kr",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sN1dRcktiWVRuRklTcWpEVWdvSWFKQnBOQ3lVVHFTQ3BsRXN1enhxc09oVkQ3NzRGMlJJdUVLRnJnWVU5UUthSlRiSGNzdnRlcTk5eGctU1d1eVY2?oc=5",
+  "score": 3,
+  "hidden": false
+ },
+ {
+  "date": "2026-12-30",
+  "cat": "산업·기업",
+  "title": "[2027년 주요 회사별 농약 신제품 ‘라인업’] ‘메틸테트라프롤’·‘테트플루피롤리멧’ 첫선",
+  "source": "영농자재신문",
+  "publisher": "https://www.newsfm.kr",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mWVRNN0xsTU1iaUQtUGtHQXRaTmZyQ0VqOUJjaF82RGV5Y3dZQXktVk9Tdzc1R0VSMXBqdF9EaVo0MndwSjVLbkVYeEdFU3AzSkE4bWdYcDRmdl9G?oc=5",
+  "score": 5,
+  "hidden": false
+ },
+ {
   "date": "2026-12-29",
   "cat": "시험·연구",
   "title": "농진청, 농약허용물질목록관리제도(PLS) 대응 농약직권등록 확대",
@@ -7,6 +27,16 @@
   "publisher": "https://go.seoul.co.kr",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTFkLXV6ZmZveDE4b0xEZGx5Qnh5Ui1kNUpiYml6NEJLLWcyXzJ0LVQ3ZGx5NVB1cFJScmJzR0luT1FQdEg3dlctRDdhTzc1U01yNlZfb2ZnV2c4YmJjS01yTDVzc0FTUTBiV3lVSDdRaXFBMHM0b21FbEhpNlFZbFc2U08xOGpzcm1n?oc=5",
   "score": 4,
+  "hidden": false
+ },
+ {
+  "date": "2026-12-28",
+  "cat": "시험·연구",
+  "title": "육묘 과정 중 사용 ‘양파 시들음병’ 방제 농약 등록",
+  "source": "서울Pn",
+  "publisher": "https://go.seoul.co.kr",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcnpNTG1tMFdjV0tQVlNCVlRoVGVSMTd5Q2xEbnFlR0Z3WktHYkNCMlRyNDRGYXU4WDQ4c2ZHMzVPT1Q2QUFOeE9CSkZpNVE4M0tYQWN0ZVZrejRLQjFYeHlIQk02YUNRcVM2NUpwNlFac0pwNlo1RHJGOA?oc=5",
+  "score": 2,
   "hidden": false
  },
  {
@@ -238,6 +268,16 @@
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYWTZveURHRlhSd20tX0VHMS1XM2pwODRqYnZRSWNEQkEybUdXYzBGNkJqSWc1MmxvbGtGazFxdWpycDdrdXg1dVd2Um9KbVBDb3h6T0VWSmxPV2JVbHNNRW5zNjNJMDU1bDNYMEZ3?oc=5",
   "score": 7,
   "hidden": false
+ },
+ {
+  "date": "2026-12-07",
+  "cat": "농약·작물보호",
+  "title": "[표지이야기] 상하흔들식 자율주행 무인방제 시스템",
+  "source": "농경과원예",
+  "publisher": "https://www.digitalagro.com",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aejV2WGUxSlFBRFQwLXRyYVE3RVJLSWp2cEZ6Z3M4Wi1aMG44WWpnUEtjTFlkZkxQUy1PQ28zUXdVUHN1NjdsakVTcmlHQmNlSjVhV2Z2ZUdXdk1YN3JGbV9XeHc3OVNTcldLS3B3?oc=5",
+  "score": 0,
+  "hidden": true
  },
  {
   "date": "2026-12-06",
@@ -4958,45 +4998,5 @@
   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Nc3JDTmVvNkNqcVR2dVh6UXFEX29FUWpGaGlnN3ZvaU9PZy1oVWxNYm5MeGZyV0p2VnVBWHNTOFVJdk52cThUOHNqLTRqTEJWY0U4?oc=5",
   "score": 0,
   "hidden": true
- },
- {
-  "date": "2026-03-09",
-  "cat": "시험·연구",
-  "title": "과학적 데이터로 농업 수확량 변동 대응",
-  "source": "환경일보",
-  "publisher": "https://www.hkbs.co.kr",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VSVJrU2RvQjVsb2VOanRQX1RoWmt2UzMxTi1fSTZpSmFpbzBubW9KRy1obEdDeEZpZWRCZ3NvWDU5LUhvQTVaaGkxd1RIeXpVcGhOWkZReGlSa2xOdTVjY1NsaW44Nm9z?oc=5",
-  "score": 0,
-  "hidden": true
- },
- {
-  "date": "2026-02-28",
-  "cat": "병해충 발생",
-  "title": "[경북] 기후위기 대응 현장 네트워크 강화, 2026년 복숭아 병해충 예찰단 본격 가동",
-  "source": "월간친환경",
-  "publisher": "https://www.digitalorganic.net",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NYkdfOEtjdzlkQzhMOGpSRzRnUW81MEZLNTBtazNRcTZYWHJVZjRQNXUxS2VYWnFkZkpPWDV6ZnNRZXNaekhhYjAzY2ZzZUN3ZlBPbURPQ3B5ZWV2b3FGQTJDYzhwYk1HM0VkcDhpaDN5dw?oc=5",
-  "score": 0,
-  "hidden": true
- },
- {
-  "date": "2026-02-26",
-  "cat": "농약·작물보호",
-  "title": "농약 제조회사·유통업계 ‘초기방제·회전율’에 승부",
-  "source": "영농자재신문",
-  "publisher": "https://www.newsfm.kr",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCQjQ3LU5KZzB2UG1rZXdJOGRyMTNIYkF2a2x1QkhKcm1oaXprZG81Vk1qNVk1QlZQaWVJbUY0VkU3ZVNnZGhaMklNYVpnWTh3MkRCVk45SjIxa1M5?oc=5",
-  "score": 3,
-  "hidden": false
- },
- {
-  "date": "2026-02-25",
-  "cat": "농약·작물보호",
-  "title": "믿고 뿌렸는데…벼멸구 방제효과 없었다",
-  "source": "농민신문",
-  "publisher": "https://www.nongmin.com",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZR2RLeF84Q0JPRGEwaHRXdVZlRTlhQW1TOG5Fckl5bGtyMVcxdTAyTkZwX25iWm91TjhTSGhNUFI4TnNqemExdmtZWTNVRmpDWHVEZFJTVE9jUQ?oc=5",
-  "score": 3,
-  "hidden": false
  }
 ]
